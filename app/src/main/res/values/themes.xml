@@ -1,0 +1,14 @@
+<resources>
+    <style name="Base.Theme.CommanderFit"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">#17345B</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#17345B</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+    </style>
+
+    <style name="Theme.CommanderFit"
+        parent="Base.Theme.CommanderFit" />
+</resources>

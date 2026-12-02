@@ -1,0 +1,181 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F4FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <!-- APP TITLE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/commanderfit"
+            android:textColor="#17345B"
+            android:textSize="30sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/tracker_weekly_fitness"
+            android:textColor="#718096"
+            android:textSize="14sp"/>
+
+        <!-- RUNNING IMAGE -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="20dp"
+            android:src="@drawable/running"
+            android:scaleType="centerCrop"
+            android:contentDescription="Running fitness image"/>
+
+        <!-- WELCOME -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="@string/welcome_commanders"
+            android:textColor="#17345B"
+            android:textSize="24sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/track_your_weekly_fitness_activities_and_monitors_your_progress"
+            android:textColor="#64748B"
+            android:textSize="15sp"/>
+
+        <!-- WEEKLY TARGET TITLE -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="@string/weekly_running_targets"
+            android:textColor="#17345B"
+            android:textSize="19sp"
+            android:textStyle="bold"/>
+
+        <!-- WEEKLY TARGET CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:background="@drawable/button_background"
+            android:elevation="6dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="YOUR WEEKLY GOAL"
+                android:textColor="#C9DDF5"
+                android:textSize="13sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="15 KM"
+                android:textColor="#FFFFFF"
+                android:textSize="38sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Weekly running target"
+                android:textColor="#DCEAFF"
+                android:textSize="14sp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="18dp"
+                android:background="#56708F"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="STAY ACTIVE. STAY STRONG."
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+        <!-- RECORD ACTIVITY -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnRecord"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="28dp"
+            android:text="@string/records_activity"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false"
+            android:backgroundTint="#17345B"
+            app:cornerRadius="16dp"
+            app:icon="@drawable/baseline_add_circle_outline_24"
+            app:iconTint="#FFFFFF"
+            app:iconPadding="12dp"/>
+
+        <!-- VIEW SAVED RESULTS -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnHistory"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="12dp"
+            android:text="@string/view_saved_results"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false"
+            android:backgroundTint="#17345B"
+            app:cornerRadius="16dp"
+            app:icon="@drawable/baseline_history_24"
+            app:iconTint="#FFFFFF"
+            app:iconPadding="12dp"/>
+
+        <!-- WEEKLY PROGRESS -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnWeeklyProgress"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="12dp"
+            android:text="@string/weekly_progress"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false"
+            android:backgroundTint="#17345B"
+            app:cornerRadius="16dp"
+            app:icon="@drawable/ic_progress"
+            app:iconTint="#FFFFFF"
+            app:iconPadding="12dp"/>
+
+        <!-- ABOUT -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAbout"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="12dp"
+            android:text="@string/all_about"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false"
+            android:backgroundTint="#17345B"
+            app:cornerRadius="16dp"
+            app:icon="@drawable/ic_about"
+            app:iconTint="#FFFFFF"
+            app:iconPadding="12dp"/>
+
+    </LinearLayout>
+</ScrollView>

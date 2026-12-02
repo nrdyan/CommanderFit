@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">CommanderFit</string>
+    <string name="commanderfit">COMMANDERFIT</string>
+    <string name="weekly_fitness_tracker">Weekly Fitness Tracker</string>
+    <string name="welcome_commander">Welcome, Commander!</string>
+    <string name="track_your_weekly_fitness_activities_and_monitor_your_progress">Track your weekly fitness activities and monitor your progress.</string>
+    <string name="weekly_running_target">Weekly Running Target</string>
+    <string name="_15_km_per_week">15 KM per week</string>
+    <string name="record_activity">Record Activity</string>
+    <string name="view_saved_result">View Saved Result</string>
+    <string name="about">About</string>
+    <string name="commanderfits">COMMANDERFIT</string>
+    <string name="tracker_weekly_fitness">Weekly Fitness Tracker</string>
+    <string name="welcome_commanders">Welcome, Commander!</string>
+    <string name="track_your_weekly_fitness_activities_and_monitors_your_progress">Track your weekly fitness activities and monitor your progress.</string>
+    <string name="weekly_running_targets">Weekly Running Target</string>
+    <string name="_20_km_per_week">15 KM per week</string>
+    <string name="records_activity">Record Activity</string>
+    <string name="view_saved_results">View Saved Result</string>
+    <string name="all_about">About</string>
+    <string name="record_fitness_task">Record Fitness Task</string>
+    <string name="masukkan_jarak_larian_km_dan_set_latihan">Masukkan jarak larian (KM) dan set latihan</string>
+    <string name="jarak_larian_km">Jarak Larian (KM)</string>
+    <string name="contoh_3_5">Contoh: 3.5</string>
+    <string name="jenis_strength_training">Jenis Strength Training</string>
+    <string name="bilangan_set_selesai">Bilangan Set Selesai</string>
+    <string name="contoh_3">Contoh: 3</string>
+    <string name="weekly_progress">Weekly Progress</string>
+</resources>

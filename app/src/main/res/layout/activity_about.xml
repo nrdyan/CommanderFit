@@ -1,0 +1,187 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F4FA"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <!-- HEADER -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="COMMANDERFIT"
+            android:textColor="#17345B"
+            android:textSize="27sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="WEEKLY FITNESS TRACKER"
+            android:textColor="#718096"
+            android:textSize="12sp"
+            android:letterSpacing="0.08"/>
+
+        <!-- HERO CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="25dp"
+            android:background="@drawable/button_background"
+            android:elevation="5dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🏃"
+                android:textSize="48sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="ABOUT COMMANDERFIT"
+                android:textColor="#FFFFFF"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Stay Active. Stay Strong."
+                android:textColor="#C9DDF5"
+                android:textSize="14sp"/>
+        </LinearLayout>
+
+        <!-- PURPOSE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="OUR PURPOSE"
+            android:textColor="#17345B"
+            android:textSize="17sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:padding="20dp"
+            android:background="#FFFFFF"
+            android:elevation="3dp"
+            android:text="CommanderFit is a weekly fitness tracking application designed to help commanders monitor and record their fitness activities. It encourages users to stay consistent and keep track of their weekly progress."
+            android:textColor="#40536B"
+            android:textSize="15sp"
+            android:lineSpacingExtra="6dp"/>
+
+        <!-- FEATURES -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="MAIN FEATURES"
+            android:textColor="#17345B"
+            android:textSize="17sp"
+            android:textStyle="bold"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="#FFFFFF"
+            android:elevation="3dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🏃  Record Fitness Activities"
+                android:textColor="#17345B"
+                android:textSize="15sp"
+                android:padding="8dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📋  Save Activity Results"
+                android:textColor="#17345B"
+    android:textSize="15sp"
+    android:padding="8dp"/>
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="📊  Monitor Weekly Progress"
+    android:textColor="#17345B"
+    android:textSize="15sp"
+    android:padding="8dp"/>
+
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="🎯  Track Weekly Target of 15 KM"
+android:textColor="#17345B"
+android:textSize="15sp"
+android:padding="8dp"/>
+
+    </LinearLayout>
+
+    <!-- GOAL -->
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="22dp"
+android:orientation="vertical"
+android:gravity="center"
+android:padding="22dp"
+android:background="#DCE6F2">
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="OUR GOAL"
+    android:textColor="#17345B"
+    android:textSize="16sp"
+    android:textStyle="bold"/>
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="10dp"
+    android:text="Building discipline, consistency and a healthier lifestyle through weekly fitness tracking."
+    android:textColor="#40536B"
+    android:textSize="14sp"
+    android:gravity="center"
+    android:lineSpacingExtra="5dp"/>
+</LinearLayout>
+
+    <!-- BACK BUTTON -->
+<com.google.android.material.button.MaterialButton
+android:id="@+id/btnHome"
+android:layout_width="match_parent"
+android:layout_height="58dp"
+android:layout_marginTop="28dp"
+android:layout_marginBottom="15dp"
+android:text="←  Back to Home"
+android:textColor="#FFFFFF"
+android:textAllCaps="false"
+android:textSize="16sp"
+android:backgroundTint="#17345B"
+app:cornerRadius="16dp"/>
+
+    </LinearLayout>
+</ScrollView>
